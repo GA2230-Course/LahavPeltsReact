@@ -1,0 +1,118 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  background: linear-gradient(135deg, #f0f4ff, #d9e6ff);
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Logo styles */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter, transform;
+  transition: filter 300ms, transform 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+  transform: scale(1.2); /* Grows slightly on hover */
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Button styles */
+button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  background: linear-gradient(90deg, #646cff, #535bf2);
+  color: white;
+  cursor: pointer;
+  transition: transform 300ms, background-color 300ms, box-shadow 300ms;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+button:hover {
+  transform: scale(1.1); /* Grows slightly on hover */
+  background: linear-gradient(90deg, #535bf2, #4348e0);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Link styles */
+a {
+  color: #646cff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: transform 300ms, color 300ms, text-shadow 300ms;
+}
+a:hover {
+  transform: scale(1.1); /* Grows slightly on hover */
+  color: #535bf2; /* Slightly darker on hover */
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Image styles */
+img {
+  transition: transform 300ms, filter 300ms;
+  border-radius: 10px;
+}
+img:hover {
+  transform: scale(1.1); /* Grows slightly on hover */
+  filter: brightness(1.2);
+}
+
+/* Add a subtle animation to headings */
+h1 {
+  font-size: 2.5rem;
+  color: #333;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Keyframes for fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Add a hover effect for paragraphs */
+p {
+  font-size: 1.1rem;
+  color: #555;
+  transition: color 300ms, transform 300ms;
+}
+p:hover {
+  color: #333;
+  transform: scale(1.05);
+}
